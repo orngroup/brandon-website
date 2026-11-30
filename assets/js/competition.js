@@ -11,7 +11,7 @@
   var Q = [
     { q: "What is the name of our restaurant at Brandon Hall?", a: ["The Orangery", "The Clarendon", "The Warwick Room", "The Brandon Grill"], c: 1, hint: '<a href="../dining/" target="_blank">Find it on our Dining page</a>' },
     { q: "How many acres of Warwickshire grounds surround the hotel?", a: ["7 acres", "17 acres", "70 acres", "170 acres"], c: 1, hint: '<a href="../christmas/" target="_blank">Find it on our Christmas page</a>' },
-    { q: "What can you enjoy beneath a glazed roof in our Leisure and Wellness area?", a: ["An ice rink", "A bowling alley", "An indoor swimming pool", "A climbing wall"], c: 2, hint: '<a href="../spa-leisure/" target="_blank">Find it on our Leisure page</a>' },
+    { q: "What can you enjoy beneath a glazed roof at Brandon Spa?", a: ["An ice rink", "A bowling alley", "An indoor swimming pool", "A climbing wall"], c: 2, hint: '<a href="../spa-leisure/" target="_blank">Find it on our Leisure page</a>' },
     { q: "Which country gives London the Christmas tree in Trafalgar Square every year?", a: ["Sweden", "Finland", "Denmark", "Norway"], c: 3, hint: "It's been a thank-you gift since 1947." },
     { q: "In The Twelve Days of Christmas, what is given on the first day?", a: ["Two turtle doves", "A partridge in a pear tree", "Five gold rings", "Three French hens"], c: 1, hint: "It's sitting in a tree." }
   ];

@@ -915,17 +915,145 @@ table.legal-table th { background: var(--beige-light); font-size: .85rem; }
 .legal li { margin-bottom: .5rem; }
 .legal .legal-toc { font-family: var(--body); }
 
-/* Health club (ClubRight) widgets on the spa page */
-.club-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 22px; align-items: start; }
-.club-card { background: var(--white); border: 1px solid var(--rule); border-top: 3px solid var(--gold); padding: 22px 22px 26px; min-width: 0; }
-.club-card h3.club-title { font-family: var(--body); font-weight: 700; font-size: 1.2rem; letter-spacing: 0; margin: 0 0 14px; color: var(--navy); }
-.clubright { min-height: 120px; overflow-x: auto; font-family: var(--body); font-size: .95rem; }
-/* Stop the site's own styles reshaping the booking widgets */
-.clubright h1, .clubright h2, .clubright h3, .clubright h4, .clubright h5, .clubright h6 { font-family: var(--body); font-size: 1rem; font-weight: 700; line-height: 1.35; letter-spacing: 0; margin: .4em 0; }
+/* ============ Brandon Spa (spa-leisure page and /spa mini-site) ============ */
+.spa-head { max-width: 680px; margin: 0 auto 2.4rem; text-align: center; }
+.spa-head h2 { margin-bottom: .35em; }
+.spa-head p { margin-left: auto; margin-right: auto; color: var(--ink-soft); }
+.spa-note { text-align: center; max-width: 70ch; margin: 1.6rem auto 0; max-width: 70ch; }
+
+/* At a glance strip under the hero */
+.spa-facts { background: var(--navy-deep); color: #E8ECEF; }
+.spa-facts-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.spa-facts .fact { padding: 20px 18px; border-left: 1px solid rgba(255,255,255,.12); display: flex; flex-direction: column; gap: 4px; }
+.spa-facts .fact:first-child { border-left: 0; padding-left: 0; }
+.spa-facts .fact-k { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+.spa-facts .fact-v { font-size: .98rem; line-height: 1.4; }
+.spa-facts a { color: #fff; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(255,255,255,.4); }
+.spa-facts a:hover { text-decoration-color: #fff; }
+@media (max-width: 860px) {
+  .spa-facts-grid { grid-template-columns: 1fr 1fr; }
+  .spa-facts .fact { padding: 16px 14px; border-left: 0; border-top: 1px solid rgba(255,255,255,.12); }
+  .spa-facts .fact:nth-child(-n+2) { border-top: 0; }
+  .spa-facts .fact:nth-child(odd) { padding-left: 0; }
+}
+
+/* Facilities */
+.fac-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.fac { background: var(--earth); display: flex; flex-direction: column; }
+.fac figure { margin: 0; aspect-ratio: 4 / 3; overflow: hidden; }
+.fac img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.fac:hover img { transform: scale(1.04); }
+.fac-b { padding: 18px 20px 22px; }
+.fac h3 { font-family: var(--body); font-weight: 700; font-size: 1.12rem; letter-spacing: 0; margin: 0 0 .35em; }
+.fac p { font-size: .95rem; color: var(--ink-soft); margin: 0; }
+@media (max-width: 1000px) { .fac-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .fac-grid { grid-template-columns: 1fr; } .fac figure { aspect-ratio: 16 / 9; } }
+
+/* Tabs shared by the booking card and membership */
+.spa-tabs { display: flex; justify-content: center; gap: 6px; margin: 0 auto 1.6rem; flex-wrap: wrap; }
+.spa-tabs [role="tab"] { font-family: var(--body); font-weight: 700; font-size: .92rem; color: var(--navy); background: transparent; border: 1.5px solid var(--rule); padding: 10px 20px; cursor: pointer; border-radius: 999px; }
+.spa-tabs [role="tab"]:hover { border-color: var(--navy); }
+.spa-tabs [role="tab"][aria-selected="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+.spa-tabs--card { justify-content: flex-start; margin: 0; padding: 14px 16px; border-bottom: 1px solid var(--rule); background: var(--beige-light); }
+.spa-tabs--card [role="tab"] { padding: 8px 16px; font-size: .88rem; background: #fff; }
+
+/* ClubRight booking card: compact, scrolls inside itself */
+.cr-card { background: #fff; border: 1px solid var(--rule); max-width: 980px; margin: 0 auto; box-shadow: 0 18px 40px -28px rgba(34,49,63,.45); }
+.cr-panel { padding: 18px 20px; max-height: 620px; overflow: auto; overscroll-behavior: contain; }
+.cr-foot { max-width: none; margin: 0; padding: 12px 20px; border-top: 1px solid var(--rule); font-size: .86rem; color: var(--ink-soft); background: var(--beige-light); }
+.cr-wait { color: var(--ink-soft); font-size: .92rem; margin: 6px 0; }
+.cr-hours { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 24px; align-items: start; }
+.cr-hours h3 { font-family: var(--body); font-weight: 700; font-size: 1.05rem; letter-spacing: 0; margin: 0 0 .6rem; }
+@media (max-width: 700px) { .cr-panel { max-height: 70vh; padding: 14px; } .cr-hours { grid-template-columns: 1fr; } }
+
+/* ClubRight's own HTML: scaled down as a whole so it sits neatly in the card */
+.clubright { font-family: var(--body); color: var(--ink); }
+.clubright *:not(.fa):not([class^="fa-"]):not([class*=" fa-"]) { font-family: inherit; }
 .clubright p { max-width: none; }
-.clubright table { width: 100%; border-collapse: collapse; }
+.clubright img, .clubright svg, .clubright canvas { max-width: 100%; }
 .clubright table td, .clubright table th { display: table-cell; float: none; }
 .clubright .hours { display: block; border: 0; padding: 0; }
-.clubright img { display: inline; max-width: 100%; }
-@media (max-width: 860px) { .club-grid { grid-template-columns: 1fr; } }
-.club-intro p, .club-note { margin-left: auto; margin-right: auto; }
+.cr-list { zoom: .74; }
+.cr-week { zoom: .8; }
+.cr-busy { zoom: .82; }
+@media (max-width: 700px) { .cr-list { zoom: .8; } .cr-week { zoom: .7; } .cr-week > div { min-width: 760px; } .cr-panel:has(.cr-week) { overflow-x: auto; } }
+
+/* Plain opening hours list */
+.hours-list { list-style: none; padding: 0; margin: 0; }
+.hours-list li { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--rule); font-size: .98rem; }
+.hours-list li:first-child { border-top: 1px solid var(--rule); }
+
+/* Treatments band */
+.spa-treat h2, .spa-treat p { color: #fff; }
+.spa-treat p { color: #E3E8EC; }
+
+/* Good to know + find us */
+.spa-visit { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: var(--gutter); align-items: start; }
+.tick-list { list-style: none; padding: 0; margin: 0 0 1.2rem; }
+.tick-list li { position: relative; padding: 9px 0 9px 26px; border-bottom: 1px solid var(--rule); }
+.tick-list li::before { content: ""; position: absolute; left: 3px; top: 16px; width: 10px; height: 5px; border-left: 2px solid var(--gold); border-bottom: 2px solid var(--gold); transform: rotate(-45deg); }
+.visit-card { background: #fff; border: 1px solid var(--rule); border-top: 3px solid var(--gold); padding: 26px 26px 28px; }
+.visit-card h3 { font-family: var(--body); font-weight: 700; font-size: 1.05rem; letter-spacing: 0; margin: 0 0 .5rem; }
+.visit-card h3 + p { margin-bottom: 1.4rem; }
+.visit-card .btn-row { margin-top: 20px; }
+.visit-card .btn { padding: 12px 18px; font-size: .88rem; }
+@media (max-width: 860px) { .spa-visit { grid-template-columns: 1fr; } }
+
+/* ---------- /spa mini-site shell ---------- */
+.spa-site { background: var(--earth); }
+.spa-top { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.96); backdrop-filter: saturate(1.2) blur(6px); border-bottom: 1px solid var(--rule); }
+.spa-top-in { display: flex; align-items: center; gap: 24px; min-height: 68px; }
+.spa-brand { display: flex; flex-direction: column; text-decoration: none; color: var(--navy); line-height: 1; }
+.spa-word { font-family: var(--display); font-size: 1.75rem; letter-spacing: .01em; color: var(--navy); }
+.spa-at { font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); margin-top: 4px; }
+.spa-nav { display: flex; gap: 22px; margin-left: auto; }
+.spa-nav a { color: var(--navy); text-decoration: none; font-size: .94rem; padding: 6px 0; border-bottom: 1.5px solid transparent; }
+.spa-nav a:hover { border-bottom-color: var(--gold); }
+.spa-join { padding: 11px 20px; font-size: .88rem; }
+.spa-hero { min-height: min(78vh, 720px); }
+.spa-hero-k { display: block; font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; font-weight: 700; }
+.spa-foot { background: var(--navy); color: #DDE3E8; padding: 48px 0 26px; }
+.spa-foot-in { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: var(--gutter); }
+.spa-foot .spa-word { color: #fff; }
+.spa-foot p { color: #C9D2DA; font-size: .94rem; margin-top: 10px; }
+.spa-foot a { color: #fff; }
+.spa-foot nav { display: flex; flex-direction: column; gap: 8px; font-size: .94rem; }
+.spa-foot nav a { text-decoration: none; }
+.spa-foot nav a:hover { text-decoration: underline; }
+.spa-foot-base { margin-top: 36px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.14); font-size: .82rem; color: #AEB9C3; }
+@media (max-width: 900px) {
+  .spa-top-in { flex-wrap: wrap; gap: 0 16px; padding-top: 10px; }
+  .spa-nav { order: 3; width: 100%; margin: 0; overflow-x: auto; gap: 18px; padding: 6px 0 8px; scrollbar-width: none; }
+  .spa-nav::-webkit-scrollbar { display: none; }
+  .spa-nav a { white-space: nowrap; }
+  .spa-join { margin-left: auto; }
+  .spa-foot-in { grid-template-columns: 1fr; }
+}
+html:has(.spa-site) { scroll-padding-top: 120px; }
+
+/* Management news panel */
+.spa-news { background: var(--beige-light); border-bottom: 1px solid var(--rule); }
+.spa-news-in { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 22px; align-items: start; padding-top: 34px; padding-bottom: 34px; }
+.spa-news-tag { font-size: .7rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #fff; background: var(--burnt); padding: 6px 10px; margin-top: 4px; }
+.spa-news h2 { font-family: var(--body); font-weight: 700; font-size: clamp(1.15rem, 2vw, 1.4rem); letter-spacing: 0; line-height: 1.3; margin: 0 0 .5rem; color: var(--navy); }
+.spa-news p { max-width: 78ch; margin: 0 0 .5rem; font-size: 1rem; }
+.spa-news a { color: var(--navy); }
+@media (max-width: 640px) { .spa-news-in { grid-template-columns: 1fr; gap: 10px; } .spa-news-tag { justify-self: start; } }
+
+/* Membership enquiry panel */
+.memb-cta { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--gutter); align-items: center; }
+.memb-a .lede { margin-bottom: 1.2rem; }
+.memb-contact { display: grid; gap: 10px; margin: 18px 0 4px; }
+.memb-line { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; background: var(--earth); text-decoration: none; color: var(--navy); }
+.memb-line strong { font-size: 1.02rem; word-break: break-word; }
+.memb-line:hover { background: var(--earth-dark); }
+@media (max-width: 860px) { .memb-cta { grid-template-columns: 1fr; } }
+
+/* Tidy ClubRight buttons and panels so they match the site */
+.clubright button, .clubright .btn, .clubright input[type="button"], .clubright input[type="submit"] { font-family: var(--body); font-weight: 700; letter-spacing: .03em; border-radius: 0; box-shadow: none; }
+.cr-week button, .cr-week .btn, .cr-week a[class*="btn"] { background: var(--navy) !important; border: 0 !important; color: #fff !important; }
+.cr-week button:hover, .cr-week .btn:hover { background: var(--burnt) !important; }
+.cr-week table { border-collapse: collapse; }
+.cr-week th { background: var(--beige-light) !important; color: var(--navy); font-weight: 700; }
+.cr-week td, .cr-week th { border-color: var(--rule) !important; }
+.cr-busy [style*="background"]:empty { display: none; }

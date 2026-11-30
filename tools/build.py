@@ -19,7 +19,7 @@ FB = "https://www.facebook.com/brandonhallhotelandspa"
 # then run: python3 tools/build.py
 SITE_URL = "https://www.brandonhallhotelandspa.com"
 
-NAV_LEFT = [("stay", "rooms-suites/", "Stay"), ("dining", "dining/", "Dining"), ("spa", "spa-leisure/", "Leisure &amp; Wellness")]
+NAV_LEFT = [("stay", "rooms-suites/", "Stay"), ("dining", "dining/", "Dining"), ("spa", "spa-leisure/", "Brandon Spa")]
 NAV_RIGHT = [("weddings", "weddings/", "Weddings"), ("meetings", "meetings-events/", "Meetings &amp; Events"), ("christmas", "celebrations/", "Christmas &amp; Celebrations")]
 
 IG_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1C2.6 9.9 2.6 10.3 2.6 12s0 2.1.1 3.3c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-3.3s0-2.1-.1-3.3c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4C15.5 4 15.1 4 12 4zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 8.1a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4zm6.2-8.3a1.1 1.1 0 1 1-2.3 0 1.1 1.1 0 0 1 2.3 0z"/></svg>'
@@ -133,7 +133,7 @@ def footer(p, scripts=()):
           <li><a href="{p}rooms-suites/">Rooms and suites</a></li>
           <li><a href="{p}dining/">The Clarendon</a></li>
           <li><a href="{p}dining/#book-table">Book a table</a></li>
-          <li><a href="{p}spa-leisure/">Leisure &amp; Wellness</a></li>
+          <li><a href="{p}spa-leisure/">Brandon Spa</a></li>
           <li><a href="{p}out-about/">Out &amp; About</a></li>
           <li><a href="{p}offers/">Offers</a></li>
           <li><a href="{BOOK}" target="_blank" rel="noopener" data-book>Book direct<span class="visually-hidden"> (opens in a new tab)</span></a></li>
@@ -302,7 +302,7 @@ def home():
       <a class="path" href="weddings/"><img src="assets/img/wedding-walk.jpg" alt="A bride and groom walking hand in hand across the lawn towards the hotel" loading="lazy"><div class="t"><h3>Weddings</h3><span>Your day, in our 17 acres</span></div></a>
       <a class="path" href="meetings-events/"><img src="assets/img/meetings/meeting-4.jpeg" data-fallback="https://www.brandonhallhotelandspa.com/wp-content/uploads/2025/09/brandon-hall-hotel-spa-warwickshire-brandon-warwickshire-pic-4-1000x750.jpeg" onerror="if(this.dataset.fallback){{this.src=this.dataset.fallback;this.dataset.fallback=''}}" alt="A conference room with round tables and a presentation screen" loading="lazy"><div class="t"><h3>Meetings and events</h3><span>Ten event spaces and an online planner</span></div></a>
       <a class="path" href="dining/"><img src="assets/img/site/dine-restaurant.jpg" data-fallback="https://www.brandonhallhotelandspa.com/wp-content/uploads/2025/09/68027_18010908440060921672.jpg" onerror="if(this.dataset.fallback){{this.src=this.dataset.fallback;this.dataset.fallback=''}}" alt="The Clarendon restaurant with mirrors and warm, ambient lighting" loading="lazy"><div class="t"><h3>The Clarendon</h3><span>Seasonal menus, lunch and dinner</span></div></a>
-      <a class="path" href="spa-leisure/"><img src="assets/img/pool.jpg" alt="The indoor swimming pool under a glazed roof" loading="lazy"><div class="t"><h3>Leisure and wellness</h3><span>Indoor pool, gym and fitness centre</span></div></a>
+      <a class="path" href="spa-leisure/"><img src="assets/img/pool.jpg" alt="The indoor swimming pool under a glazed roof" loading="lazy"><div class="t"><h3>Brandon Spa</h3><span>Indoor pool, gym and fitness centre</span></div></a>
     </div>
   </div>
 </section>
@@ -906,12 +906,12 @@ def rooms():
 # ----------------------------------------------------------------
 def leisure():
     p = "../"
-    h = head(p, f"Leisure and wellness | {HOTEL}",
+    h = head(p, f"Brandon Spa | {HOTEL}",
              "Indoor swimming pool, gym and fitness centre at Brandon Hall Hotel and Spa, near Coventry in Warwickshire.")
     body = f'''
 <section class="hero hero--page">
   <img src="../assets/img/pool.jpg" alt="The indoor swimming pool under a glazed roof" fetchpriority="high">
-  <div class="wrap"><h1>Leisure and wellness</h1><p>Swim, train or simply slow down, a few steps from your room.</p></div>
+  <div class="wrap"><h1>Brandon Spa</h1><p>Pool, gym, classes and treatments in the grounds of Brandon Hall Hotel and Spa.</p></div>
 </section>
 
 <section class="section">
