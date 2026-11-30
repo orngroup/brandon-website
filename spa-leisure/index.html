@@ -114,6 +114,32 @@ try { if (matchMedia("(max-width: 760px)").matches && !sessionStorage.getItem("b
   </div>
 </section>
 
+<section class="section" id="health-club">
+  <div class="wrap">
+    <div class="center club-intro" style="max-width:760px;margin:0 auto 2.4rem">
+      <span class="kicker">The Brandon Health Club</span>
+      <h2>Opening times, classes and bookings</h2>
+      <p>See when the pool, gym and fitness centre are open, check this week's class timetable, and book your place online.</p>
+    </div>
+    <div class="club-grid">
+      <div class="club-card" id="opening-times">
+        <h3 class="club-title">Opening times</h3>
+        <div class="clubright"><div id="clubrightopeningtimes" data-clubname="thebrandonhealthclub"></div></div>
+      </div>
+      <div class="club-card club-card--wide" id="timetable">
+        <h3 class="club-title">Class timetable</h3>
+        <div class="clubright"><div id="clubrighttimetable" data-clubname="thebrandonhealthclub"></div></div>
+      </div>
+    </div>
+    <div class="club-card mt-2" id="book-class">
+      <h3 class="club-title">Book a class or session</h3>
+      <div class="clubright"><div id="clubrightcalendar" data-clubname="thebrandonhealthclub" data-classes=""></div></div>
+      <noscript><p>To see opening times or book a class, please call reception on <a href="tel:+442477102555">024 7710 2555</a>.</p></noscript>
+    </div>
+    <p class="small center mt-2 club-note">Use of the health club and spa is subject to our <a class="textlink" href="terms/">spa and health club terms and conditions</a>. Questions? Call reception on <a class="textlink" href="tel:+442477102555">024 7710 2555</a>.</p>
+  </div>
+</section>
+
 <section class="section">
   <div class="wrap split">
     <div class="a"><figure class="mount"><img src="../assets/img/grounds-lawn.jpg" alt="Wide striped lawns and mature trees in the hotel grounds" loading="lazy"></figure></div>
@@ -128,7 +154,7 @@ try { if (matchMedia("(max-width: 760px)").matches && !sessionStorage.getItem("b
 
 <section class="section--tight section--navy">
   <div class="wrap cta-band" style="padding-top:56px;padding-bottom:56px">
-    <div><h2>Plan your stay</h2><p>For opening times and anything else about the leisure club, call reception on <a href="tel:+442477102555" style="color:#fff">024 7710 2555</a>.</p></div>
+    <div><h2>Plan your stay</h2><p>Opening times and classes are <a href="#health-club" style="color:#fff">shown above</a>. For anything else about the leisure club, call reception on <a href="tel:+442477102555" style="color:#fff">024 7710 2555</a>.</p></div>
     <a class="btn btn--book" href="https://booking.profitroom.com/en/brandonhallhotelspawarwickshire/home?no-cache=&amp;currency=GBP" target="_blank" rel="noopener">Book direct</a>
   </div>
 </section>
@@ -192,5 +218,8 @@ try { if (matchMedia("(max-width: 760px)").matches && !sessionStorage.getItem("b
 </footer>
 <script src="../assets/js/venue-data.js"></script>
 <script src="../assets/js/site.js"></script>
+<script src="https://thebrandonhealthclub.clubright.co.uk/js/openingTimes.js"></script>
+<script src="https://thebrandonhealthclub.clubright.co.uk/js/timetable.js"></script>
+<script src="https://thebrandonhealthclub.clubright.co.uk/js/calendar.js"></script>
 </body>
 </html>

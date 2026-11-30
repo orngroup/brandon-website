@@ -914,3 +914,18 @@ table.legal-table th { background: var(--beige-light); font-size: .85rem; }
 .legal ul { padding-left: 1.2rem; }
 .legal li { margin-bottom: .5rem; }
 .legal .legal-toc { font-family: var(--body); }
+
+/* Health club (ClubRight) widgets on the spa page */
+.club-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 22px; align-items: start; }
+.club-card { background: var(--white); border: 1px solid var(--rule); border-top: 3px solid var(--gold); padding: 22px 22px 26px; min-width: 0; }
+.club-card h3.club-title { font-family: var(--body); font-weight: 700; font-size: 1.2rem; letter-spacing: 0; margin: 0 0 14px; color: var(--navy); }
+.clubright { min-height: 120px; overflow-x: auto; font-family: var(--body); font-size: .95rem; }
+/* Stop the site's own styles reshaping the booking widgets */
+.clubright h1, .clubright h2, .clubright h3, .clubright h4, .clubright h5, .clubright h6 { font-family: var(--body); font-size: 1rem; font-weight: 700; line-height: 1.35; letter-spacing: 0; margin: .4em 0; }
+.clubright p { max-width: none; }
+.clubright table { width: 100%; border-collapse: collapse; }
+.clubright table td, .clubright table th { display: table-cell; float: none; }
+.clubright .hours { display: block; border: 0; padding: 0; }
+.clubright img { display: inline; max-width: 100%; }
+@media (max-width: 860px) { .club-grid { grid-template-columns: 1fr; } }
+.club-intro p, .club-note { margin-left: auto; margin-right: auto; }
