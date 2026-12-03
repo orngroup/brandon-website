@@ -1,27 +1,29 @@
 /* ============ Brandon Spa v2 — two-column page (info left, booking right) ============
    Loaded after site.css on /spa-leisure/ and /spa/. */
-.spa2-sec { padding-top: clamp(28px, 4vw, 48px); padding-bottom: clamp(40px, 6vw, 72px); }
-.spa2 { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: clamp(24px, 3.2vw, 48px); align-items: start; }
+.spa2-sec { padding-top: clamp(40px, 5vw, 72px); padding-bottom: clamp(56px, 7vw, 96px); }
+.spa2-wrap { max-width: 1480px; }
+.spa2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: clamp(28px, 3.6vw, 64px); align-items: start; }
 
 /* left: about the spa */
 .spa2-info .kicker { display: block; }
 .spa2-info h2 { margin: .1em 0 .3em; }
-.spa2-lede { color: var(--ink-soft); margin: 0 0 1.2rem; max-width: 62ch; }
-.spa2-tabs { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 6px; margin: 0 0 18px; }
-.spa2-tabs [role="tab"] { font-family: var(--body); font-weight: 700; font-size: .86rem; color: var(--navy); background: #fff; border: 1.5px solid var(--rule); padding: 8px 14px; cursor: pointer; border-radius: 999px; }
+.spa2-lede { color: var(--ink-soft); margin: 0 0 1.6rem; max-width: 62ch; font-size: 1.08rem; line-height: 1.7; }
+.spa2-tabs { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 8px; margin: 0 0 26px; }
+.spa2-tabs [role="tab"] { font-family: var(--body); font-weight: 700; font-size: .86rem; color: var(--navy); background: #fff; border: 1.5px solid var(--rule); padding: 10px 18px; cursor: pointer; border-radius: 999px; }
 .spa2-tabs [role="tab"]:hover { border-color: var(--navy); }
 .spa2-tabs [role="tab"][aria-selected="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
 .spa2-panel { animation: spa2fade .25s ease; }
 @keyframes spa2fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
-.spa2-panel figure { margin: 0 0 18px; aspect-ratio: 12 / 7; overflow: hidden; background: var(--navy); }
+.spa2-panel figure { margin: 0 0 26px; aspect-ratio: 12 / 7; overflow: hidden; background: var(--navy); }
 .spa2-panel figure img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .spa2-panel h3 { font-family: var(--display); font-weight: 400; font-size: clamp(1.6rem, 2.4vw, 2.1rem); margin: 0 0 .35em; color: var(--navy); }
-.spa2-panel p { color: var(--ink-soft); }
-.spa2-panel .btn-row { margin-top: 18px; }
+.spa2-panel p { color: var(--ink-soft); line-height: 1.7; margin-bottom: 1.1rem; }
+.spa2-panel .tick-list li { padding-top: 12px; padding-bottom: 12px; }
+.spa2-panel .btn-row { margin-top: 26px; }
 .spa2-panel .btn { padding: 12px 18px; font-size: .88rem; }
 
 /* overview tiles */
-.spa2-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.spa2-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .spa2-tile { position: relative; display: block; aspect-ratio: 12 / 7; overflow: hidden; border: 0; padding: 0; cursor: pointer; background: var(--navy); }
 .spa2-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
 .spa2-tile:hover img, .spa2-tile:focus-visible img { transform: scale(1.04); }
@@ -29,23 +31,23 @@
 .spa2-tile--wide { grid-column: 1 / -1; aspect-ratio: 24 / 7; }
 
 /* class tiles */
-.spa2-classes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0 4px; }
+.spa2-classes { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 22px 0 8px; }
 .spa2-classes img { width: 100%; aspect-ratio: 8 / 3; object-fit: cover; display: block; }
 
 /* news */
-.spa2-news { background: var(--beige-light); border-left: 3px solid var(--gold); padding: 14px 18px; margin: 0 0 20px; font-size: .95rem; }
+.spa2-news { background: var(--beige-light); border-left: 3px solid var(--gold); padding: 18px 22px; margin: 0 0 30px; font-size: .98rem; line-height: 1.7; }
 .spa2-news b { color: var(--navy); }
 
 /* right: booking card */
 .spa2-book { position: sticky; top: 96px; }
 .spa2-book .cr-card { max-width: none; margin: 0; }
-.spa2-book-h { padding: 18px 20px 6px; }
+.spa2-book-h { padding: 26px 28px 12px; }
 .spa2-book-h .kicker { display: block; }
 .spa2-book-h h2 { margin: .1em 0 .2em; font-size: clamp(1.6rem, 2.3vw, 2.1rem); }
 .spa2-book-h p { margin: 0 0 6px; font-size: .9rem; color: var(--ink-soft); }
-.spa2-book .cr-panel { max-height: calc(100vh - 330px); min-height: 360px; }
-.spa2-book .cr-list { zoom: .66; }
-.spa2-book .cr-week { zoom: .6; }
+.spa2-book .cr-panel { max-height: calc(100vh - 340px); min-height: 420px; padding: 20px 24px; }
+.spa2-book .cr-list { zoom: .82; }
+.spa2-book .cr-week { zoom: .7; }
 .spa2-book .cr-panel:has(.cr-week) { overflow-x: auto; }
 .spa2-book .cr-week > div { min-width: 760px; }
 .spa2-book .cr-hours { grid-template-columns: 1fr; }
