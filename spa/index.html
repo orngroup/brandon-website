@@ -29,6 +29,8 @@
 <link rel="preload" href="../assets/fonts/italiana-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/lato-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/spa-v2.css">
+<style>.spa2-book{top:84px}</style>
 </head>
 <body class="spa-site">
 <a class="skip" href="#main">Skip to content</a>
@@ -36,123 +38,52 @@
   <div class="wrap spa-top-in">
     <a class="spa-brand" href="#top" aria-label="Brandon Spa, back to top"><span class="spa-word">Brandon Spa</span><span class="spa-at">at Brandon Hall Hotel and Spa</span></a>
     <nav class="spa-nav" aria-label="Brandon Spa">
-      <a href="#facilities">Facilities</a><a href="#timetable">Timetable</a><a href="#membership">Membership</a><a href="#treatments">Treatments</a><a href="#visit">Visit</a>
+      <a href="#swim" data-open="swim">Swim</a><a href="#gym" data-open="gym">Gym</a><a href="#classes" data-open="classes">Classes</a><a href="#treatments" data-open="treatments">Treatments</a><a href="#membership" data-open="membership">Membership</a><a href="#visit" data-open="visit">Visit</a>
     </nav>
-    <a class="btn btn--book spa-join" href="#membership">Enquire</a>
+    <a class="btn btn--book spa-join" href="#book">Book a class</a>
   </div>
 </header>
 <main id="main">
 <section class="hero spa-hero" id="top">
   <img src="../assets/img/pool.jpg" alt="The indoor swimming pool under a glazed roof" fetchpriority="high">
   <div class="wrap"><span class="spa-hero-k">Health club and spa · Brandon, Warwickshire</span><h1>Brandon Spa</h1><p>Pool, gym, classes and treatments in the grounds of Brandon Hall Hotel and Spa.</p>
-  <div class="btn-row"><a class="btn btn--book" href="#timetable">Book a class</a><a class="btn btn--line btn--light" href="#membership">Membership enquiries</a></div></div>
+  <div class="btn-row"><a class="btn btn--book" href="#book">Book a class</a><a class="btn btn--line btn--light" href="#membership" data-open="membership">Membership enquiries</a></div></div>
 </section>
 <section class="spa-facts" aria-label="At a glance">
   <div class="wrap spa-facts-grid">
     <div class="fact"><span class="fact-k">Open daily</span><span class="fact-v">Weekdays 6am to 9.30pm<br>Weekends 7am to 8pm</span></div>
-    <div class="fact"><span class="fact-k">Classes</span><span class="fact-v"><a href="#timetable">See this week and book</a></span></div>
-    <div class="fact"><span class="fact-k">Membership</span><span class="fact-v"><a href="#membership">Enquire about joining</a></span></div>
+    <div class="fact"><span class="fact-k">Classes</span><span class="fact-v"><a href="#book">See this week and book</a></span></div>
+    <div class="fact"><span class="fact-k">Membership</span><span class="fact-v"><a href="#membership" data-open="membership">Enquire about joining</a></span></div>
     <div class="fact"><span class="fact-k">Call us</span><span class="fact-v"><a href="tel:+442477102555">024 7710 2555</a></span></div>
   </div>
 </section>
-<section class="spa-news" aria-label="News">
-  <div class="wrap spa-news-in">
-    <span class="spa-news-tag">News</span>
-    <div><h2>Brandon Spa is now managed by Brandon Hall Hotel and Spa</h2>
-    <p>We're pleased to share that Brandon Hall Hotel and Spa is now managing Brandon Spa directly. Our own team now looks after the pool, gym, classes and treatments, with the same warm welcome you get across the hotel.</p>
-    <p>You can keep booking classes online as usual. If you have any questions about your membership, please speak to our team at reception, call <a href="tel:+442477102555">024 7710 2555</a> or email <a href="mailto:reservations@brandonhallhotelandspa.com">reservations@brandonhallhotelandspa.com</a>.</p></div>
-  </div>
-</section>
-<section class="section spa-sec" id="about">
-  <div class="wrap intro">
-    <div class="t"><span class="kicker">Brandon Spa</span><h2>Train, swim and relax under one roof</h2></div>
-    <div class="c">
-      <p class="lede">A calm, welcoming health club and spa in the grounds of Brandon Hall Hotel and Spa, for members, day guests and everyone staying with us.</p>
-      <p>Start the day with a swim under the glass roof, fit in a workout or a class, then unwind in the sauna and steam room. With free parking and 17 acres of gardens and woodland outside the door, it's an easy escape from everyday life.</p>
+<section class="section spa2-sec" id="spa">
+  <div class="wrap spa2">
+    <div class="spa2-info" id="spa-info">
+      <span class="kicker">Brandon Spa</span>
+      <h2>Swim, train and relax, all in one place</h2>
+      <p class="spa2-lede">A calm, welcoming health club and spa in the grounds of Brandon Hall Hotel and Spa, for members, day guests and everyone staying with us.</p>
+      <p class="spa2-news"><b>News:</b> Brandon Spa is now run by Brandon Hall Hotel and Spa. Book classes online as usual; for membership questions call <a href="tel:+442477102555">024 7710 2555</a> or email <a href="mailto:reservations@brandonhallhotelandspa.com">reservations@brandonhallhotelandspa.com</a>.</p>
+      <a class="btn btn--book spa2-mbook" href="#book">Book a class</a>
+      <div class="spa2-tabs spa-tabs" role="tablist" aria-label="About Brandon Spa"><button role="tab" id="tab-spa-overview" aria-controls="panel-spa-overview" aria-selected="true" tabindex="0">Overview</button><button role="tab" id="tab-spa-swim" aria-controls="panel-spa-swim" aria-selected="false" tabindex="-1">Swim</button><button role="tab" id="tab-spa-gym" aria-controls="panel-spa-gym" aria-selected="false" tabindex="-1">Gym</button><button role="tab" id="tab-spa-classes" aria-controls="panel-spa-classes" aria-selected="false" tabindex="-1">Classes</button><button role="tab" id="tab-spa-relax" aria-controls="panel-spa-relax" aria-selected="false" tabindex="-1">Sauna &amp; steam</button><button role="tab" id="tab-spa-treatments" aria-controls="panel-spa-treatments" aria-selected="false" tabindex="-1">Treatments</button><button role="tab" id="tab-spa-membership" aria-controls="panel-spa-membership" aria-selected="false" tabindex="-1">Membership</button><button role="tab" id="tab-spa-visit" aria-controls="panel-spa-visit" aria-selected="false" tabindex="-1">Visit</button></div>
+      <div class="spa2-panel" role="tabpanel" id="panel-spa-overview" aria-labelledby="tab-spa-overview"><div class="spa2-tiles"><button type="button" class="spa2-tile" data-open="swim" aria-label="Swim"><img src="../assets/img/spa/swim.jpg" alt="The indoor pool" loading="lazy"><span>Swim</span></button><button type="button" class="spa2-tile" data-open="gym" aria-label="Gym"><img src="../assets/img/spa/gym.jpg" alt="Resistance machines in the gym" loading="lazy"><span>Gym</span></button><button type="button" class="spa2-tile" data-open="classes" aria-label="Classes"><img src="../assets/img/spa/classes.jpg" alt="The studio with spin bikes" loading="lazy"><span>Classes</span></button><button type="button" class="spa2-tile" data-open="relax" aria-label="Sauna &amp; steam"><img src="../assets/img/spa/relax.jpg" alt="The pool hall" loading="lazy"><span>Sauna &amp; steam</span></button><button type="button" class="spa2-tile" data-open="treatments" aria-label="Treatments"><img src="../assets/img/spa/treatments.jpg" alt="The lake in the grounds" loading="lazy"><span>Treatments</span></button><button type="button" class="spa2-tile" data-open="membership" aria-label="Membership"><img src="../assets/img/spa/membership.jpg" alt="Brandon Spa" loading="lazy"><span>Membership</span></button><button type="button" class="spa2-tile spa2-tile--wide" data-open="visit" aria-label="Plan your visit"><img src="../assets/img/spa/visit.jpg" alt="The lawns at Brandon Hall" loading="lazy"><span>Plan your visit</span></button></div></div><div class="spa2-panel" role="tabpanel" id="panel-spa-swim" aria-labelledby="tab-spa-swim" hidden><figure><img src="../assets/img/spa/swim.jpg" alt="The heated indoor pool under a glazed roof" loading="lazy"></figure><h3>Indoor pool</h3><p>A heated indoor pool beneath a glazed roof, bright in every season. Swim lengths before work, join an Aqua class or bring the family at the weekend.</p><ul class="tick-list"><li>Adults-only swimming from 7pm, Monday to Thursday</li><li>Children in the pool need one adult (18+) for every two children at all times</li><li>Last entry to the pool is one hour before closing; the pool closes 30 minutes before the club</li><li>Please shower before you swim</li></ul><div class="btn-row"><a class="btn btn--book" href="#book">Book Aqua or a session</a><a class="btn btn--line" href="#" data-open="membership">Membership</a></div></div><div class="spa2-panel" role="tabpanel" id="panel-spa-gym" aria-labelledby="tab-spa-gym" hidden><figure><img src="../assets/img/spa/gym.jpg" alt="Resistance machines in the gym" loading="lazy"></figure><h3>Gym</h3><p>Free weights, plate-loaded and resistance machines, functional training kit and a full line of cardio equipment, with space to train at your own pace.</p><ul class="tick-list"><li>For ages 16 and over</li><li>Open the same hours as the club</li><li>Wipes and sanitiser at every station — please wipe down after use</li></ul><div class="btn-row"><a class="btn btn--book" href="#" data-open="membership">Join the club</a><a class="btn btn--book" href="#book">See classes</a></div></div><div class="spa2-panel" role="tabpanel" id="panel-spa-classes" aria-labelledby="tab-spa-classes" hidden><figure><img src="../assets/img/spa/classes.jpg" alt="The studio with spin bikes" loading="lazy"></figure><h3>Classes</h3><p>Group classes in the studio and the pool, led by our instructors. Pick a class in the timetable, then log in or create an account to book your place.</p><div class="spa2-classes"><img src="../assets/img/spa/classes/aqua.jpg" alt="Aqua" loading="lazy"><img src="../assets/img/spa/classes/circuits.jpg" alt="Circuits" loading="lazy"><img src="../assets/img/spa/classes/core.jpg" alt="Core" loading="lazy"><img src="../assets/img/spa/classes/dance-fit.jpg" alt="Dance Fit" loading="lazy"><img src="../assets/img/spa/classes/pilates.jpg" alt="Pilates" loading="lazy"><img src="../assets/img/spa/classes/pump-and-tone.jpg" alt="Pump &amp; Tone" loading="lazy"><img src="../assets/img/spa/classes/spin.jpg" alt="Spin" loading="lazy"><img src="../assets/img/spa/classes/yoga.jpg" alt="Yoga" loading="lazy"></div><div class="btn-row"><a class="btn btn--book" href="#book">See this week and book</a></div></div><div class="spa2-panel" role="tabpanel" id="panel-spa-relax" aria-labelledby="tab-spa-relax" hidden><figure><img src="../assets/img/spa/relax.jpg" alt="The pool hall" loading="lazy"></figure><h3>Sauna and steam</h3><p>Unwind after a swim or a workout in the sauna and steam room, just off the pool.</p><ul class="tick-list"><li>For ages 16 and over</li><li>Shower before use and drink plenty of water</li><li>Swimwear at all times; no glass in wet areas</li><li>Leave if you feel unwell and tell a member of the team</li></ul><div class="btn-row"><a class="btn btn--line" href="#" data-open="visit">Before you visit</a></div></div><div class="spa2-panel" role="tabpanel" id="panel-spa-treatments" aria-labelledby="tab-spa-treatments" hidden><figure><img src="../assets/img/spa/treatments.jpg" alt="The lake in the hotel grounds" loading="lazy"></figure><h3>Treatments and spa days</h3><p>Take time out with a massage or facial, make a day of it with a spa day, or treat someone special with a gift voucher. Our team will help you choose and book.</p><div class="btn-row"><a class="btn btn--book" href="tel:+442477102555">Call 024 7710 2555</a><a class="btn btn--line" href="mailto:reservations@brandonhallhotelandspa.com?subject=Brandon%20Spa%20treatment%20enquiry">Email us</a><a class="btn btn--line" href="../voucher/">Gift vouchers</a></div></div><div class="spa2-panel" role="tabpanel" id="panel-spa-membership" aria-labelledby="tab-spa-membership" hidden><figure><img src="../assets/img/spa/membership.jpg" alt="Brandon Spa" loading="lazy"></figure><h3>Become a member</h3><p>Membership gives you the gym, indoor pool, sauna, steam room and studio classes, with free parking every time you visit.</p><ul class="tick-list"><li>Individual, joint and family memberships</li><li>Book classes online once you've joined</li><li>Gym, sauna and steam room for ages 16 and over</li></ul><div class="visit-card" style="margin-top:14px"><h3>Membership enquiries</h3><p>Tell us what you're looking for and we'll talk you through the options, prices and a tour of the club.</p><div class="btn-row"><a class="btn btn--book" href="mailto:reservations@brandonhallhotelandspa.com?subject=Brandon%20Spa%20membership%20enquiry">Email the spa team</a><a class="btn btn--line" href="tel:+442477102555">Call 024 7710 2555</a></div></div></div><div class="spa2-panel" role="tabpanel" id="panel-spa-visit" aria-labelledby="tab-spa-visit" hidden><figure><img src="../assets/img/spa/visit.jpg" alt="The lawns at Brandon Hall" loading="lazy"></figure><h3>Plan your visit</h3><ul class="hours-list"><li><span>Monday to Friday</span><strong>6am to 9.30pm</strong></li><li><span>Saturday and Sunday</span><strong>7am to 8pm</strong></li></ul><ul class="tick-list"><li>Free parking and Wi-Fi for every visitor</li><li>Please check in at reception when you arrive</li><li>Staying at the hotel? Ask reception about using the club during your stay</li><li>Seventeen acres of gardens and woodland to explore after your visit</li></ul><p>Brandon Spa, Brandon Hall Hotel and Spa, Main Street, Brandon, Coventry CV8 3FW</p><div class="btn-row"><a class="btn btn--line" href="https://maps.app.goo.gl/vrHw7TCEFRN97tN4A" target="_blank" rel="noopener">Get directions<span class="visually-hidden"> (opens in a new tab)</span></a><a class="btn btn--line" href="tel:+442477102555">Call 024 7710 2555</a></div><p class="small mt-1">Use of the club is subject to our <a class="textlink" href="../spa-leisure/terms/">spa and health club terms and conditions</a>.</p></div>
     </div>
-  </div>
-</section>
-<section class="section section--white spa-sec" id="facilities">
-  <div class="wrap">
-    <div class="spa-head"><span class="kicker">Facilities</span><h2>Everything in one place</h2></div>
-    <div class="fac-grid"><article class="fac"><figure><img src="../assets/img/site/leisure-pool.jpg" alt="The indoor swimming pool" loading="lazy"></figure><div class="fac-b"><h3>Indoor pool</h3><p>A heated indoor pool beneath a glazed roof, bright in every season, with adults-only swimming in the evenings.</p></div></article><article class="fac"><figure><img src="../assets/img/site/leisure-fitness.jpg" alt="Resistance machines in the gym" loading="lazy"></figure><div class="fac-b"><h3>Gym</h3><p>Free weights, plate-loaded and resistance machines, functional training kit and a full line of cardio equipment.</p></div></article><article class="fac"><figure><img src="../assets/img/site/leisure-gym.jpg" alt="Spin bikes in the studio" loading="lazy"></figure><div class="fac-b"><h3>Studio and classes</h3><p>A dedicated studio for group classes, including spin, with sessions you can book online.</p></div></article><article class="fac"><figure><img src="../assets/img/pool.jpg" alt="The pool and spa" loading="lazy"></figure><div class="fac-b"><h3>Sauna and steam</h3><p>A sauna and steam room to relax and recover after a swim or a workout.</p></div></article></div>
-  </div>
-</section>
-<section class="section spa-sec" id="timetable">
-  <div class="wrap">
-    <div class="spa-head"><span class="kicker">Classes and times</span><h2>Book a class or session</h2><p>Live from our booking system. Choose a class, then log in or create an account to book your place.</p></div>
+    <aside class="spa2-book" id="book" aria-label="Book a class or session">
     <div class="cr-card">
-      <div class="spa-tabs spa-tabs--card" role="tablist" aria-label="Club times and bookings">
-        <button role="tab" id="tab-cr-classes" aria-controls="panel-cr-classes" aria-selected="true" tabindex="0">Upcoming classes</button>
+      <div class="spa2-book-h"><span class="kicker">Live timetable</span><h2>Book a class or session</h2><p>Choose a class, then log in or create an account to book your place.</p></div>
+      <div class="spa-tabs spa-tabs--card" role="tablist" aria-label="Timetable views">
+        <button role="tab" id="tab-cr-classes" aria-controls="panel-cr-classes" aria-selected="true" tabindex="0">Upcoming</button>
         <button role="tab" id="tab-cr-week" aria-controls="panel-cr-week" aria-selected="false" tabindex="-1">Week view</button>
-        <button role="tab" id="tab-cr-hours" aria-controls="panel-cr-hours" aria-selected="false" tabindex="-1">Opening and busy times</button>
+        <button role="tab" id="tab-cr-hours" aria-controls="panel-cr-hours" aria-selected="false" tabindex="-1">Opening times</button>
       </div>
-      <div role="tabpanel" id="panel-cr-classes" aria-labelledby="tab-cr-classes" class="cr-panel"><div class="clubright cr-list"><div id="clubrighttimetable" data-clubname="thebrandonhealthclub"><p class="cr-wait">Loading upcoming classes…</p></div></div></div>
-      <div role="tabpanel" id="panel-cr-week" aria-labelledby="tab-cr-week" class="cr-panel" hidden><div class="clubright cr-week"><div id="clubrightcalendar" data-clubname="thebrandonhealthclub" data-classes=""><p class="cr-wait">Loading this week…</p></div></div></div>
+      <div role="tabpanel" id="panel-cr-classes" aria-labelledby="tab-cr-classes" class="cr-panel"><div class="clubright cr-list"><div id="clubrighttimetable" data-clubname="brandonhallhotelandspa"><p class="cr-wait">Loading upcoming classes…</p></div></div></div>
+      <div role="tabpanel" id="panel-cr-week" aria-labelledby="tab-cr-week" class="cr-panel" hidden><div class="clubright cr-week"><div id="clubrightcalendar" data-clubname="brandonhallhotelandspa" data-classes=""><p class="cr-wait">Loading this week…</p></div></div></div>
       <div role="tabpanel" id="panel-cr-hours" aria-labelledby="tab-cr-hours" class="cr-panel" hidden>
-        <div class="cr-hours"><div><h3>Club opening times</h3><ul class="hours-list"><li><span>Monday to Friday</span><strong>6am to 9.30pm</strong></li><li><span>Saturday and Sunday</span><strong>7am to 8pm</strong></li></ul><p class="small mt-1">Pool closes 30 minutes before the club. Adults-only swimming from 7pm, Monday to Thursday.</p></div><div><h3>How busy is it?</h3><div class="clubright cr-busy"><div id="clubrightopeningtimes" data-clubname="thebrandonhealthclub"></div></div></div></div>
+        <div class="cr-hours"><div><h3>Club opening times</h3><ul class="hours-list"><li><span>Monday to Friday</span><strong>6am to 9.30pm</strong></li><li><span>Saturday and Sunday</span><strong>7am to 8pm</strong></li></ul><p class="small mt-1">Pool closes 30 minutes before the club. Adults-only swimming from 7pm, Monday to Thursday.</p></div></div>
       </div>
       <p class="cr-foot">Can't see the timetable? Call reception on <a href="tel:+442477102555">024 7710 2555</a> and we'll book for you.</p>
     </div>
-  </div>
-</section>
-<section class="section section--white spa-sec" id="membership">
-  <div class="wrap memb-cta">
-    <div class="memb-a">
-      <span class="kicker">Membership</span>
-      <h2>Become a member</h2>
-      <p class="lede">Membership gives you the gym, indoor pool, sauna, steam room and studio classes, with free parking every time you visit.</p>
-      <ul class="tick-list">
-        <li>Individual, joint and family memberships</li>
-        <li>Book classes online once you've joined</li>
-        <li>Gym, sauna and steam room for ages 16 and over</li>
-      </ul>
-    </div>
-    <div class="memb-b visit-card">
-      <h3>Membership enquiries</h3>
-      <p>Tell us a little about what you're looking for and our team will talk you through the options, prices and a tour of the club.</p>
-      <div class="memb-contact">
-        <a class="memb-line" href="mailto:reservations@brandonhallhotelandspa.com?subject=Brandon%20Spa%20membership%20enquiry"><span class="fact-k">Email</span><strong>reservations@brandonhallhotelandspa.com</strong></a>
-        <a class="memb-line" href="tel:+442477102555"><span class="fact-k">Call</span><strong>024 7710 2555</strong></a>
-      </div>
-      <div class="btn-row"><a class="btn btn--book" href="mailto:reservations@brandonhallhotelandspa.com?subject=Brandon%20Spa%20membership%20enquiry">Email the spa team</a><a class="btn btn--line" href="../contact/">Contact us</a></div>
-    </div>
-  </div>
-</section>
-<section class="section section--navy spa-sec spa-treat" id="treatments">
-  <div class="wrap split">
-    <div class="a"><figure class="mount"><img src="../assets/img/grounds-lake.jpg" alt="The lake in the hotel grounds" loading="lazy"></figure></div>
-    <div class="b">
-      <span class="kicker">Treatments</span>
-      <h2>Relax and unwind</h2>
-      <p>Take time out with a massage or facial, make a day of it with a spa day, or treat someone special with a gift voucher. Our team will help you choose and book.</p>
-      <div class="btn-row"><a class="btn btn--book" href="tel:+442477102555">Call 024 7710 2555</a><a class="btn btn--line btn--light" href="mailto:reservations@brandonhallhotelandspa.com?subject=Brandon%20Spa%20treatment%20enquiry">Email us</a><a class="btn btn--line btn--light" href="../voucher/">Gift vouchers</a></div>
-    </div>
-  </div>
-</section>
-<section class="section spa-sec" id="visit">
-  <div class="wrap spa-visit">
-    <div>
-      <span class="kicker">Good to know</span>
-      <h2>Before you visit</h2>
-      <ul class="tick-list">
-        <li>The gym, sauna and steam room are for ages 16 and over.</li>
-        <li>Children in the pool need one adult for every two children at all times.</li>
-        <li>Adults-only swimming from 7pm, Monday to Thursday.</li>
-        <li>Last entry to the pool is one hour before closing, and the pool closes 30 minutes before the club.</li>
-        <li>Free parking and Wi-Fi for every visitor.</li>
-        <li>Spa treatments and spa days can be booked by calling 024 7710 2555 or emailing reservations@brandonhallhotelandspa.com.</li>
-        <li>Staying at the hotel? Ask reception about using the club during your stay.</li>
-      </ul>
-      <p class="small">Use of the club is subject to our <a class="textlink" href="../spa-leisure/terms/">spa and health club terms and conditions</a>.</p>
-    </div>
-    <div class="visit-card">
-      <h3>Find us</h3>
-      <p>Brandon Spa<br>Brandon Hall Hotel and Spa<br>Main Street, Brandon<br>Coventry CV8 3FW</p>
-      <h3>Opening times</h3>
-      <ul class="hours-list"><li><span>Monday to Friday</span><strong>6am to 9.30pm</strong></li><li><span>Saturday and Sunday</span><strong>7am to 8pm</strong></li></ul>
-      <div class="btn-row"><a class="btn btn--line" href="https://maps.app.goo.gl/vrHw7TCEFRN97tN4A" target="_blank" rel="noopener">Get directions<span class="visually-hidden"> (opens in a new tab)</span></a><a class="btn btn--line" href="tel:+442477102555">Call 024 7710 2555</a></div>
-    </div>
+  </aside>
   </div>
 </section>
 </main>
@@ -165,8 +96,8 @@
   <div class="wrap spa-foot-base">&copy; <span data-year>2026</span> Brandon Hall Hotel and Spa. All rights reserved.</div>
 </footer>
 <script src="../assets/js/spa.js"></script>
-<script src="https://thebrandonhealthclub.clubright.co.uk/js/openingTimes.js"></script>
-<script src="https://thebrandonhealthclub.clubright.co.uk/js/timetable.js"></script>
-<script src="https://thebrandonhealthclub.clubright.co.uk/js/calendar.js"></script>
+<script src="../assets/js/spa-v2.js"></script>
+<script src="https://brandonhallhotelandspa.clubright.co.uk/js/timetable.js"></script>
+<script src="https://brandonhallhotelandspa.clubright.co.uk/js/calendar.js"></script>
 </body>
 </html>
