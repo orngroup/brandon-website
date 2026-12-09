@@ -1,0 +1,18 @@
+GUEST INFORMATION PAGE – SPA & LEISURE UPDATE (9 Dec 2026)
+
+Where to upload
+- Upload the "information" folder to the hotel website, www.brandonhallhotelandspa.com,
+  replacing the existing /information/ folder (the one the room QR code opens).
+- Only index.html has changed. The PDFs and QR images are the same as before.
+- The printed QR code (https://www.brandonhallhotelandspa.com/information/) does not change,
+  so nothing needs reprinting. The spa tab can be linked directly as /information/#spa.
+
+What changed
+- Tab renamed "Spa & leisure", with: opening times by day,
+  weekly class timetable, spa treatments line, membership prices with a Join online button.
+- Opening times, classes and prices are taken from ClubRight on 9 Dec 2026.
+
+Please confirm before going live
+- Last-entry times (8.30pm weekdays, 7.00pm weekends) – carried over from the old page.
+- The spa treatments line ("not available at the moment").
+- Christmas and New Year opening times, if different.
