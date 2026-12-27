@@ -24,16 +24,31 @@
     var acc = (data.accounts && data.accounts[p.platform]) || {};
     var name = p.platform === "instagram" ? "@" + (acc.name || "brandonhallhotelandspa") : (acc.name || "Brandon Hall Hotel and Spa");
     var label = (p.platform === "instagram" ? "Instagram" : "Facebook") + " post";
-    var cap = (p.caption || "").trim();
+    var cap = (p.caption || "").replace(/\n\s*\n+/g, "\n").trim();
     return '<a class="soc-card soc-card--' + p.platform + '" href="' + esc(p.url) + '" target="_blank" rel="noopener">' +
       (p.image ? '<span class="soc-img' + (p.video ? " soc-img--video" : "") + '"><img src="' + esc(p.image) + '" alt="' + esc(cap ? cap.slice(0, 120) : label) + '" loading="lazy" onerror="this.parentNode.remove()"></span>' : "") +
       (cap ? '<span class="soc-cap">' + esc(cap) + "</span>" : "") +
       '<span class="soc-foot"><img class="soc-av" src="' + esc(acc.picture || LOGO) + '" alt="" loading="lazy" onerror="this.src=\'' + LOGO + '\'">' +
       '<span class="soc-who"><strong>' + esc(name) + "</strong><span>" + esc(ago(p.time)) + "</span></span>" +
-      '<span class="soc-pf" title="' + label + '">' + ICON[p.platform] + '<span class="visually-hidden">' + label + ", opens in a new tab</span></span></span></a>";
+      '<span class="soc-pf" title="' + (p.also ? "On Instagram and Facebook" : label) + '">' + ICON[p.platform] + (p.also ? ICON[p.also.platform] : "") + '<span class="visually-hidden">' + label + ", opens in a new tab</span></span></span></a>";
+  }
+  /* The same post is usually shared to Facebook and Instagram. Show it once, with both icons:
+     matched on the first 60 letters of the caption, posted within 12 hours of each other. */
+  function key(c) { return String(c || "").toLowerCase().replace(/[^a-z0-9]+/g, "").slice(0, 60); }
+  function merge(list) {
+    var out = [];
+    (list || []).forEach(function (p) {
+      var k = key(p.caption), t = new Date(p.time).getTime();
+      var twin = k.length >= 20 && out.filter(function (q) {
+        return q.platform !== p.platform && !q.also && key(q.caption) === k && Math.abs(new Date(q.time).getTime() - t) < 12 * 3600 * 1000;
+      })[0];
+      if (twin) { twin.also = { platform: p.platform, url: p.url }; if (!twin.image && p.image) twin.image = p.image; }
+      else out.push(p);
+    });
+    return out;
   }
   function draw() {
-    var list = (data.posts || []).filter(function (p) { return filter === "all" || p.platform === filter; });
+    var list = (data.posts || []).filter(function (p) { return filter === "all" || p.platform === filter || (p.also && p.also.platform === filter); });
     if (!list.length) { grid.innerHTML = '<p class="soc-empty">No posts to show yet.</p>'; more.hidden = true; return; }
     grid.innerHTML = list.slice(0, shown).map(card).join("");
     more.hidden = list.length <= shown;
@@ -57,6 +72,6 @@
   fetch(FEED, ctl ? { signal: ctl.signal } : {}).then(function (r) { return r.json(); }).then(function (j) {
     clearTimeout(timer);
     if (!j || !j.ok || !(j.posts || []).length) return fallback();
-    data = j; draw();
+    j.posts = merge(j.posts); data = j; draw();
   }).catch(function () { clearTimeout(timer); fallback(); });
 })();
