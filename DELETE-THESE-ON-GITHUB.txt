@@ -1,0 +1,39 @@
+Old files to delete from orngroup/brandon-website (nothing on the site links to them any more)
+
+FOLDERS (open the folder on GitHub, click ... at the top right, Delete directory)
+seo-favicon-update/
+social/social/
+social/assets/
+
+downloads/
+afternoon-tea-menu-2026.pdf
+brandon-hall-menus-2026.pdf
+canapes-and-fizz-menu-2026.pdf
+christmas-brochure-2026.pdf
+christmas-day-lunch-menu-2026.pdf
+christmas-joiner-party-nights-menu.pdf
+christmas-private-party-nights-menu.pdf
+clarendon-bar-menu.pdf
+clarendon-childrens-menu.pdf
+clarendon-dinner-bed-breakfast-menu.pdf
+clarendon-lunch-menu.pdf
+clarendon-restaurant-bar-wine-list.pdf
+clarendon-restaurant-menu.pdf
+clarendon-sunday-lunch-menu.pdf
+clarendon-tapas-menu.pdf
+clarendon-wine-list.pdf
+festive-afternoon-tea-menu-2026.pdf
+festive-dining-menu-2026.pdf
+new-years-eve-dinner-menu-2026.pdf
+poster-christmas-new-year.pdf
+poster-christmas-parties.pdf
+poster-festive-dining.pdf
+poster-new-years-eve.pdf
+the-clarendon-bar-menu.pdf
+
+information/
+a-la-carte-menu.pdf   (duplicate: the page uses clarendon-menu.pdf)
+clarendon-drinks-menu.pdf
+sunday-lunch-menu.pdf
+
+KEEP: downloads/a-la-carte-menu.pdf and information/clarendon-menu.pdf
